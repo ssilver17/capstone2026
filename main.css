@@ -30,7 +30,7 @@ font-family: "superclarendon", serif;
    font-family: "superclarendon", serif;
    font-weight: 400;
    font-style: normal;
-   font-size: 42px;
+   font-size: 2rem;
    margin-bottom: 5px;
    padding: 0px 20px;
    color: var(--off-black);
@@ -40,7 +40,7 @@ h3 {
    font-family: "helvetica-neue-lt-pro", sans-serif;
    font-weight: 500;
    font-style: normal;
-   font-size: 32px;
+   font-size: 1.5rem;
    color: var(--dark-yellow-orange);
    padding: 30px 20px 0px 20px;
 }
@@ -49,7 +49,7 @@ h3 {
 p {  
    font-family: "helvetica-neue-lt-pro", sans-serif;
    font-weight: 400;
-   font-size: 28px;
+   font-size: 1.2rem;
    padding: 20px 20px 10px 20px;
  }
 
@@ -73,6 +73,23 @@ p {
   padding: 20px;
  }
 
+ /*gallery images*/
+ .gallery {
+   column-count: 2;
+   column-gap: 1rem; 
+ }
+
+ .gallery img {
+   width: 100%;
+   display: block;
+   transition: transform 0.3 ease;
+ }
+
+ @media (max-width: 768px) {
+   .gallery {
+      column-count: 1;
+   }
+ }
 
 /*nav bar*/
 nav {
@@ -95,8 +112,8 @@ nav ul {
 
 ul li {
    height: 60px;
-   line-height: 40px;
-   padding: 0 10px;
+   line-height: 1rem;
+   padding: 10px 10px;
 }
 
 
@@ -134,12 +151,16 @@ li a {
 .centered-container-white {
   display: block;
   justify-content: center;
-  padding: 40px 250px;
+  max-width: 800px;
+  margin: auto;
+  /*padding: 40px 250px;*/
 }
 
 .centered-container-yellow {
    display: block;
    justify-content: center;
+   max-width: max-content;
+   margin: auto;
    text-align: center;
    padding: 40px 50px;
    background-color: rgba(243, 203, 58, 0.909);
