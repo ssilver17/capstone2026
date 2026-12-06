@@ -18,10 +18,19 @@
  }
 
 h1 {
-font-family: "superclarendon", serif;
+   font-family: "superclarendon", serif;
    font-weight: 300;
    font-style: normal;
    font-size: 42px;
+   line-height: 1.25;
+   color: var(--off-black);
+ }
+
+ .hero-title {
+   font-family: "helvetica-neue-lt-pro", sans-serif;
+   font-weight: 300;
+   font-style: normal;
+   font-size: 2rem;
    line-height: 1.25;
    color: var(--off-black);
  }
@@ -134,6 +143,15 @@ li a {
    font-size: 30px;
  }
 
+ .platform a {
+   font-family: "helvetica-neue-lt-pro", sans-serif;
+   font-weight: 500;
+   font-style: normal;
+   font-size: 1.5rem;
+   color: var(--gray-dark);
+   
+ }
+
 /*hero image*/
 .hero-image {
    height: 20%;
@@ -198,7 +216,7 @@ footer ul {
    list-style: none ;
    display: flex;
    justify-content: flex-end;
-   margin: 10px;
+   margin: 30px 10px 10px 10px;
    font-size: 16px;
 }
 
