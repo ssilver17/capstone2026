@@ -124,13 +124,16 @@ ul li {
    padding: 10px 10px;
 }
 
+a {
+   color: #eac345;
+}
 
 li a {
    color: #ffffff;
    text-decoration: none;
  }
 
-li a:hover {
+nav li a:hover {
    color: #eac345;
  }
 
