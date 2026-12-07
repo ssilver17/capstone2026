@@ -130,11 +130,9 @@ li a {
    text-decoration: none;
  }
 
-
- li a:hover {
+li a:hover {
    color: #eac345;
  }
-
 
  nav ul li:first-child {
    margin-right: auto;
